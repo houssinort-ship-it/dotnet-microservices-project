@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/services/">
+    <Project Path="ApiGateway/ApiGateway.csproj" />
+    <Project Path="ProductsAPI/ProductsAPI.csproj" />
+    <Project Path="OrdersAPI/OrdersAPI.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="Shared/Contracts/Contracts.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrdersAPI.Tests/OrdersAPI.Tests.csproj" />
+  </Folder>
+</Solution>

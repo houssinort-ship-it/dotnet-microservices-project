@@ -1,0 +1,31 @@
+@host = http://localhost:5047
+
+### Gateway health
+GET {{host}}/health
+
+### Products through the gateway
+GET {{host}}/apigateway/products
+Accept: application/json
+
+### Create a product through the gateway
+POST {{host}}/apigateway/products
+Content-Type: application/json
+
+{
+  "name": "Wireless Keyboard",
+  "stockQuantity": 20,
+  "price": 89.00
+}
+
+### Orders through the gateway
+GET {{host}}/apigateway/orders
+Accept: application/json
+
+### Create an order through the gateway
+POST {{host}}/apigateway/orders
+Content-Type: application/json
+
+{
+  "customerName": "Ada Lovelace",
+  "productId": 1
+}

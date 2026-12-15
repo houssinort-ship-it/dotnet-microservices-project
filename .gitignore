@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------
+# .NET / Visual Studio / JetBrains
+# ---------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+*.log
+*.binlog
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+.vscode/
+*.csproj.user
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+# Build results / artifacts
+[Dd]ebugPublic/
+[Rr]eleases/
+build/
+bld/
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+.nuget/
+
+# Test results / coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+TestResults/
+
+# EF Core local tooling
+*.dbmdl
+*.jfm
+*.db
+
+# ---------------------------------------------------------------
+# Local configuration & secrets - never commit these
+# ---------------------------------------------------------------
+appsettings.*.local.json
+appsettings.Local.json
+.env
+.env.*
+!.env.example
+secrets.json
+*.pfx
+*.snk
+
+# ---------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini

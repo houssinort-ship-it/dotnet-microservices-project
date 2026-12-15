@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Integration contracts shared by the services that publish/consume them.
+    Contains only message DTOs: no EF Core, no MassTransit, no business logic.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Contracts</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>
